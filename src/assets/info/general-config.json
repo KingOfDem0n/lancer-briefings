@@ -5,15 +5,15 @@
   "defaultTitle": "MSMC |",
   "icon": "/faction-logos/msmc.svg",
   "header": {
-    "planet": "Heiligtum-6 'Deep Blue'",
+    "planet": "DIADEM DELTA Zone",
     "year": "5017u",
-    "system": "Heiligtum",
-    "gate": "Rào Cỏ",
-    "ring": "Annamite",
+    "system": "Krorochi",
+    "gate": "Not specified",
+    "ring": "Not specified",
     "headerTitle": "Mirrorsmoke",
-    "headerSubtitle": "Mercenary Company",
+    "headerSubtitle": "Mercenary Network",
     "subheaderTitle": "Contract Work",
-    "subheaderSubtitle": "Sierra-Whiskey-Alpha-Golf"
+    "subheaderSubtitle": "The White Glove Affair"
   },
   "pilotSpecialInfo": {}
 }
