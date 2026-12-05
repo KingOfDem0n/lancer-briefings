@@ -90,10 +90,10 @@ export default {
 			fileContents.forEach(content => {
 				let event = {};
 				event["title"] = content.split("\n")[0];
-				event["location"] = content.split("\n")[1];
-				event["time"] = content.split("\n")[2];
-				event["thumbnail"] = content.split("\n")[3];
-				event["content"] = content.split("\n").splice(4).join("\n");
+				// event["location"] = content.split("\n")[1];
+				// event["time"] = content.split("\n")[2];
+				event["thumbnail"] = content.split("\n")[1];
+				event["content"] = content.split("\n").splice(2).join("\n");
 				this.events = [...this.events, event];
 			});
 			this.events = this.events.reverse();

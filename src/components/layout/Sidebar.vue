@@ -19,7 +19,7 @@
 				</router-link>
 				<router-link class="clipped-bottom-right" to="/events">
 					<img src="/icons/events.svg" />
-					<span>Logs</span>
+					<span>Codex</span>
 				</router-link>
 			</o-sidebar>
 		</section>

@@ -3,7 +3,7 @@
 		<section id="events" :class="{ animate: animate }" class="section-container">
 			<div class="section-header clipped-medium-backward">
 				<img src="/icons/clockwork.svg" />
-				<h1>BEATS</h1>
+				<h1>Knowledge</h1>
 			</div>
 			<div class="section-content-container">
 				<div class="events-list-container">
@@ -20,15 +20,15 @@
 			<div style="height: 52px; overflow: hidden">
 				<div class="section-header clipped-medium-backward-events-logs">
 					<img src="/icons/conversation.svg" />
-					<h1>EVENT LOG</h1>
+					<h1>Details</h1>
 				</div>
 				<div class="rhombus-back">&nbsp;</div>
 			</div>
 			<div class="section-content-container extra-margins">
 				<div class="event" v-if="selectedEvent.title">
 					<div class="name">
-						<h1>{{ selectedEvent.location }} // {{ selectedEvent.time }}</h1>
-						<h2>{{ selectedEvent.title }}</h2>
+						<h1>{{ selectedEvent.title }}</h1>
+						<img class="center-img" :src="selectedEvent.thumbnail"/>
 					</div>
 					<vue-markdown-it :source="selectedEvent.content" class="markdown" />
 				</div>
@@ -36,6 +36,15 @@
 		</section>
 	</div>
 </template>
+
+<style scoped>
+.center-img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%; /* Optional: ensure width is less than 100% */
+}
+</style>
 
 <script>
 import { VueMarkdownIt } from '@f3ve/vue-markdown-it';

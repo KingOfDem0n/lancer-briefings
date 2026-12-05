@@ -1,16 +1,24 @@
 <template>
 	<div class="event">
 		<div class="name">
-			<h1>{{ event.location }} // {{ event.time }}</h1>
-			<h2>{{ event.title }}</h2>
+			<h1>{{ event.title }}</h1>
 		</div>
-		<img class="thumbnail" :src="event.thumbnail" />
+		<img class="center-img" :src="event.thumbnail" />
 		<div class="preview">
 			{{ getPreview }}
 		</div>
 		<a @click.prevent="selectEvent">Read More</a>
 	</div>
 </template>
+
+<style scoped>
+.center-img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 30%; /* Optional: ensure width is less than 100% */
+}
+</style>
 
 <script>
 import EventModal from "@/components/modals/EventModal.vue";
