@@ -1,5 +1,5 @@
 Sunthos
-.\public\sunthos-surface.png
+\sunthos-surface.png
 
 Sunthos is planet full of Dilithium, a material used for regulation of reation in a warp core critical in both intra-inter system travel ship. Normally a rare and expensive resource, but not on Sunthos. This has brought its people wealth, fame, a luxury living...and its ultimate downfall. For where there is people and abundance of wealth, there's greed. The exact details are unknown, but the Baronies claim to have mining rights of Sunthos, being that it lies within Baronies controlled Krorochi system. There was a resistence to the change, which was quickly dealt with in what is now known as the Rubicon massacre. So tragic was the massacre that it forever transform the planet nearly uninhabitable and the Union had to intervened for despite Baronies law dictating they have the right in choosing how to manage their system they are still part of the Union, and thus is binded to its law and regulation in fair treatment of human population...to the extent that the Union can or willing to enforce.
 
